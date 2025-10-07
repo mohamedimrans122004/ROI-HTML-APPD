@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern ROI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Modern ROI Calculator</h1>
+
+        <div class="card">
+            <h2>Add a Project</h2>
+            <input type="text" id="project" placeholder="Project Name">
+            <input type="number" id="gain" placeholder="Gain ($)">
+            <input type="number" id="cost" placeholder="Cost ($)">
+            <button id="addBtn">Add Project</button>
+        </div>
+
+        <div class="card table-card">
+            <h2>Projects ROI</h2>
+            <table id="roiTable">
+                <thead>
+                    <tr>
+                        <th>Project</th>
+                        <th>Gain ($)</th>
+                        <th>Cost ($)</th>
+                        <th>ROI (%)</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="card chart-card">
+            <h2>ROI Chart</h2>
+            <canvas id="roiChart"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
